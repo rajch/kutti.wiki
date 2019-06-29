@@ -2,5 +2,6 @@ Welcome to the kutti wiki! Things are still chaotic, but some semblance of order
 
 ## Components
 - LocalProvisioner
-- VBoxVMDriver
+- Core
+- [VBoxVMDriver](https://github.com/rajch/kutti/wiki/VBoxVMDriver)
 
